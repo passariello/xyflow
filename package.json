@@ -35,7 +35,7 @@
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "rimraf": "^3.0.2",
-    "rollup": "^3.23.0",
+    "rollup": "^3.29.5",
     "turbo": "^1.10.0",
     "typescript": "5.1.3"
   }
